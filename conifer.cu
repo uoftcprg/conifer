@@ -1568,6 +1568,7 @@ static const Algorithm algorithms[] = {
 	{"cfr+", {0, {I, I}, {-I, -I}, {1, 1}}, true},
 	{"lcfr", {0, {1, 1}, {1, 1}, {1, 1}}, true},
 	{"dcfr", {0, {1.5, 1.5}, {0, 0}, {2, 2}}, true},
+	{"dcfr+", {0, {1.5, 1.5}, {-I, -I}, {4, 4}}, true},
 	{"pcfr", {1, {I, I}, {I, I}, {0, 0}}, false},
 	{"pcfr+", {1, {I, I}, {-I, -I}, {2, 2}}, true},
 	{"pdcfr+", {1, {2.3, 2.3}, {-I, -I}, {5, 5}}, true},
@@ -1578,8 +1579,9 @@ static const Algorithm algorithms[] = {
 
 static const char help[] =
 	"usage: conifer [options] sfps us\n"
-	"  -a, --algorithm NAME  cfr, cfr+, lcfr, dcfr, pcfr, pcfr+ (the\n"
-	"                        default), pdcfr+, hs-dcfr, hs-pcfr+, hpcfr+\n"
+	"  -a, --algorithm NAME  cfr, cfr+, lcfr, dcfr, dcfr+, pcfr,\n"
+	"                        pcfr+ (the default), pdcfr+, hs-dcfr,\n"
+	"                        hs-pcfr+, hpcfr+\n"
 	"  -t, --iterations N    iterations (default 1000; -1: until -e)\n"
 	"  -e, --epsilon E       stop once the exploitability is at most E\n"
 	"  -c, --check N         exploitability every N iterations\n"
